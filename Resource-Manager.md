@@ -1,5 +1,6 @@
-
-RC file
+> If you want to Embed your assests in the .exe file itself, instead of sending them along with your .exe file
+>
+> You can use Resource Manager
 
 ## [resource.h](https://github.com/IrfanJames/SFML_ImGui_Template/blob/main/CirciutGUI/resource.h)
 ```C++
