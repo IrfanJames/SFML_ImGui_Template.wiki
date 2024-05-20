@@ -38,4 +38,6 @@ IDR_LOGO	BMP	"assets\\Images\\Logo\\bitmaps\\Logo.bmp"
 // ...
 ```
 
+> ### Resource View in Visual Studio (All Embedded Resources)
+> ![All Embedded Resources](https://github.com/IrfanJames/SFML_ImGui_Template/blob/main/CirciutGUI/assets/temp/rc.png)
 
