@@ -2,7 +2,7 @@ Welcome to the SFML_ImGui_Template wiki!
 
 A Complete Project of Blank App with everything working
 
-> This Project help you code 80% of an App of Medium Complexity in 4-5 Hours
+> This Project helps you code the first 80% of an App of Medium Complexity in 4-5 Hours
 
 ## This project has the following out of the box
 - [x] Already Setup
