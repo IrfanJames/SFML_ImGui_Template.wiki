@@ -2,7 +2,7 @@
 RC file
 
 ## [resource.h](https://github.com/IrfanJames/SFML_ImGui_Template/blob/main/CirciutGUI/resource.h)
-```C
+```C++
 // ...
 
 // text file (.txt)
@@ -22,4 +22,20 @@ RC file
 
 // ...
 ```
+
+## [BlankApp.rc](https://github.com/IrfanJames/SFML_ImGui_Template/blob/main/CirciutGUI/CirciutGUI.rc)
+```C
+// ...
+
+#include "resource.h"
+
+IDR_TEXT1	TEXT	"assets\\temp\\very_important_data.txt"
+IDR_MP3_1	MP3     "assets\\Audio\\video-game-menu-click-sounds-1483731Drag.mp3"
+IDR_FONT2	FONT	"assets\\Fonts\\CalibriL_1_FNT\\CalibriL_1_14.fnt"
+IDR_BOX		PNG	"assets\\Images\\Icons\\Bitmaps\\Boxes.png"
+IDR_LOGO	BMP	"assets\\Images\\Logo\\bitmaps\\Logo.bmp"
+
+// ...
+```
+
 
