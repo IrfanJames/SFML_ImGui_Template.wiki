@@ -18,19 +18,19 @@ A Complete Project of Blank App with everything working
     * so it is Optional, and doesn't come in default BlankApp
 - [x] Three Configs
     * Debug
-    * Realase
+    * Release
     * Dist
 - [x] Embedded [Resource Manager](https://github.com/IrfanJames/SFML_ImGui_Template/wiki/Resource-Manager) (Embed any type of Assest in .exe itself)
 - [x] [Utility Libraries](https://github.com/IrfanJames/SFML_ImGui_Template/wiki/Utils)
     - [x] [Timer](https://github.com/IrfanJames/SFML_ImGui_Template/wiki/Timer)
     - [x] [Logging](https://github.com/IrfanJames/SFML_ImGui_Template/wiki/Logging)
       * Only Debug has Console
-      * Realase prints in .txt file (automatically generated)
+      * Release prints in .txt file (automatically generated)
       * Dist disables Logging
-      * All 3 behaviors with same code (but in differnt configs)
+      * All 3 behaviours with same code (but in different configs)
     - [x] Open/Save As [Dialog Box](https://github.com/IrfanJames/SFML_ImGui_Template/wiki/Dialog-Boxes) (Window Native)
 - [x] A Simple Software Architecture
-    * It Separates unrealated Systems into different Namespaces
+    * It Separates unrelated Systems into different Namespaces
 
 > Remember this is a Project with just some Code already written
 > 
